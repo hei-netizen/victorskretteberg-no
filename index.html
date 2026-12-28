@@ -1,11 +1,205 @@
 <!DOCTYPE html>
-<html lang="no">
+<html lang="nb">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Victor Skretteberg</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#fff;color:#111}h1{font-weight:600;font-size:clamp(2rem,6vw,4rem);margin:1rem;text-align:center}</style>
+<title>Victor Skretteberg skaffer kunder til bedrifter</title>
+<meta name="description" content="Du driver bedriften. Jeg skaffer kundene. Vi får bare betalt når annonsene gir deg salg.">
+<link rel="canonical" href="https://victorskretteberg.no/">
+<link rel="alternate" hreflang="nb" href="https://victorskretteberg.no/">
+<link rel="alternate" hreflang="en" href="https://victorskretteberg.no/en/">
+<link rel="alternate" hreflang="x-default" href="https://victorskretteberg.no/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://victorskretteberg.no/"><meta property="og:title" content="Victor Skretteberg skaffer kunder til bedrifter"><meta property="og:description" content="Du driver bedriften. Jeg skaffer kundene. Vi får bare betalt når annonsene gir deg salg."><meta property="og:image" content="https://victorskretteberg.no/filer/deling-no.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f0f6f3">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="filer/familjen-500.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Victor Skretteberg", "url": "https://victorskretteberg.no/", "sameAs": ["https://www.linkedin.com/in/victor-skretteberg-b7a562299/"], "worksFor": {"@type": "Organization", "name": "Arcads", "url": "https://arcads.no/"}}</script>
+<style>
+@font-face{font-family:"Familjen Grotesk";font-weight:400;font-display:swap;src:url(filer/familjen-400.woff2) format("woff2")}
+@font-face{font-family:"Familjen Grotesk";font-weight:500;font-display:swap;src:url(filer/familjen-500.woff2) format("woff2")}
+@font-face{font-family:"Familjen Grotesk";font-weight:600;font-display:swap;src:url(filer/familjen-600.woff2) format("woff2")}
+
+:root{--skog:#0c2f22;--dyp:#08241a;--bak:#f0f6f3;--tegl:#ff7b47;--tegl2:#ff9267;--himmel:#6fb0f2;--smor:#f6e59a;--mint:#bfe6d3;--kant:clamp(20px,4.2vw,84px);--g:19px}
+@media(max-width:899px){:root{--g:12px}}
+*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}
+body{background:var(--bak);color:var(--skog);font:400 clamp(18px,1.36vw,24px)/1.48 "Familjen Grotesk",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}.hel{white-space:nowrap}a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+h1,h2,h3{font-weight:500;letter-spacing:-.045em;line-height:.94;text-wrap:balance}h2{font-size:clamp(46px,7.2vw,138px)}p{text-wrap:pretty}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+.knapp{display:inline-block;background:var(--skog);color:#fff;text-decoration:none;font-weight:500;font-size:clamp(19px,1.45vw,25px);line-height:1.2;padding:.95em 1.5em 1em;border-radius:6px;transition:background-color .18s ease,transform .16s ease-out}
+.knapp:active{transform:scale(.97)}.knapp.varm{background:var(--tegl);color:var(--dyp)}
+@media(hover:hover){.knapp:hover{background:#1c4a37}.knapp.varm:hover{background:var(--tegl2)}}
+.skjult{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Topp */
+.topp{position:relative;display:flex;flex-direction:column;overflow:hidden}
+.hode{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px var(--kant) 0;font-weight:500}
+.hode strong{white-space:nowrap;font-weight:600;font-size:1.12em;letter-spacing:-.02em}.hode span{display:flex;gap:clamp(16px,2vw,36px)}
+.topp h1{font-size:16vw;line-height:.88;padding:34px var(--kant) 0;letter-spacing:-.055em}
+.topp .inn{padding:22px var(--kant) 28px}.topp .inn p{font-size:1.1em;line-height:1.38;margin-bottom:22px}.topp .inn .google{font-size:1em;font-weight:500;margin:0}
+.rad{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}
+.topp .foto{width:100%;height:auto;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 38%}
+@media(max-width:899px){.hode .post{display:none}}
+@media(min-width:900px){.topp{height:max(100svh,62vw);max-height:78vw}.topp .foto{position:absolute;inset:0;height:100%;aspect-ratio:auto;object-position:50% 0;z-index:-1}.hode{padding-top:28px}
+ .topp h1{font-size:10.9vw;padding-top:1.5vw;line-height:.84}.topp .inn{position:absolute;right:var(--kant);top:33vw;width:26.5vw;padding:0}.topp .inn p{font-size:clamp(17px,1.5vw,30px);margin-bottom:1.7vw}}
+@media(prefers-reduced-motion:no-preference){.topp h1{animation:opp .8s cubic-bezier(.16,1,.3,1) both}.topp .inn{animation:opp .8s .12s cubic-bezier(.16,1,.3,1) both}.topp .foto{animation:ro 1.6s cubic-bezier(.16,1,.3,1) both}@keyframes opp{from{transform:translateY(26px)}}@keyframes ro{from{transform:scale(1.045)}}}
+/* Kunder */
+.ja>h2{padding:clamp(76px,9vw,170px) var(--kant) clamp(40px,5vw,96px);max-width:11.5em}
+.kunde{display:grid;overflow:hidden}
+.kunde .tekst{padding:clamp(44px,5vw,100px) var(--kant);display:flex;flex-direction:column;justify-content:space-between;gap:clamp(26px,4vw,80px)}
+.kunde .tall{font-size:41vw;font-weight:500;letter-spacing:-.065em;line-height:.76;white-space:nowrap;margin-left:-.03em}
+.kunde .under{display:grid;gap:22px}.hva{font-size:1.16em;line-height:1.36;max-width:24em}
+.kunde blockquote p{font-size:1.16em;line-height:1.36;font-weight:500}.kunde cite{font-style:normal;display:block;margin-top:.4em;font-size:.92em}
+.kunde figure{overflow:hidden;aspect-ratio:1/1}.kunde figure img{width:100%;height:100%;object-fit:cover}
+.ur{background:var(--himmel)}.ur figure img{transform:scale(1.2);transform-origin:62% 0}
+.mokki{background:var(--smor)}.leid{background:var(--mint)}
+.leid .stor{font-size:clamp(33px,4.1vw,80px)!important;line-height:1.04!important;letter-spacing:-.04em;text-wrap:balance}
+@media(min-width:900px){.kunde{grid-template-columns:1fr 36vw;min-height:45vw}.kunde figure{aspect-ratio:auto;position:relative}.kunde figure img{position:absolute;inset:0}.kunde .tall{font-size:25vw}.mokki .tall{font-size:20.5vw}.kunde .under{grid-template-columns:1.1fr 1fr;gap:3vw;align-items:end}
+ .mokki{grid-template-columns:36vw 1fr}.mokki figure{order:-1}}
+@media(max-width:899px){.mokki .tall{font-size:35vw}.kunde figure{aspect-ratio:1/1.05}}
+/* Avtalen */
+.regn{background:var(--skog);color:#eef7f2;padding:clamp(76px,9vw,170px) var(--kant)}
+.regn .over{display:grid;gap:28px;margin-bottom:clamp(52px,6vw,110px)}.regn .over p{max-width:31em}.regn .over p+p{margin-top:1em}
+.regn label{display:block;font-size:1.18em}.kr{display:block;font-size:clamp(40px,4.6vw,88px);font-weight:500;letter-spacing:-.045em;line-height:1.15;font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:clamp(76px,7.4vw,140px);margin:18px 0 0;cursor:grab;border-radius:6px;color:inherit;
+ background:linear-gradient(90deg,#d6eae0 calc(var(--q)*.95),var(--tegl) calc(var(--q)*.95) var(--q),#1b4635 var(--q))}
+input[type=range]:active{cursor:grabbing}
+input[type=range]::-webkit-slider-runnable-track{height:100%}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:100%;border:0;background:linear-gradient(#fff,#fff) center/6px 100% no-repeat,radial-gradient(circle at center,#fff 0 var(--g),transparent calc(var(--g) + 1px))}
+input[type=range]::-moz-range-thumb{width:44px;height:100%;border:0;border-radius:0;background:linear-gradient(#fff,#fff) center/6px 100% no-repeat,radial-gradient(circle at center,#fff 0 var(--g),transparent calc(var(--g) + 1px))}
+.leg{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:14px;list-style:none;padding:0}.leg li:before{content:"";display:inline-block;width:.8em;height:.8em;border-radius:2px;background:#d6eae0;margin-right:.5em}.leg li+li:before{background:var(--tegl)}
+.dom{display:grid;gap:22px;margin-top:clamp(36px,4vw,76px)}.merke{font-size:1.18em;margin-bottom:.3em}
+.svar{font-size:18vw;font-weight:500;letter-spacing:-.065em;line-height:.9;white-space:nowrap;color:var(--tegl);font-variant-numeric:tabular-nums}
+.fordi{min-height:5.6em;max-width:23em}.fordi a{display:inline-block;margin-top:.7em;font-weight:500}
+@media(min-width:900px){.regn .over,.dom{grid-template-columns:7fr 5fr;gap:6vw;align-items:end}.svar{font-size:12vw}}
+@media(max-width:899px){.svar{line-height:1.05}}
+/* Jobbene */
+.hvem{display:grid}.hvem>div{padding:clamp(68px,7.5vw,145px) var(--kant)}.hvem ul{list-style:none;padding:0;margin-top:clamp(30px,3.6vw,70px)}
+.hvem li{border-top:1px solid #0c2f2240;padding-block:22px 28px}.hvem h3{font-size:clamp(26px,2.3vw,44px);letter-spacing:-.03em;line-height:1.1;margin-bottom:.4em}.hvem li p{max-width:27em}
+.din{background:#dcebe3}.min{background:var(--tegl);color:var(--dyp)}.min li{border-color:#08241a66}
+@media(min-width:900px){.hvem{grid-template-columns:37fr 63fr}.din h2{font-size:5.2vw}.din,.min{display:flex;flex-direction:column;justify-content:space-between}.min h2{font-size:9.6vw}.min h3{font-size:clamp(30px,3vw,58px)}.hvem .din{padding-right:3vw}}
+/* Annonsestripa */
+.laget{padding-block:clamp(76px,8.5vw,165px) 0;overflow:hidden}.laget .topptekst{padding-inline:var(--kant);display:grid;gap:18px;margin-bottom:clamp(32px,3.8vw,72px)}.laget .topptekst p{font-size:1.16em}
+@media(min-width:900px){.laget .topptekst{grid-template-columns:7fr 5fr;gap:6vw;align-items:end}}
+.stripe{display:flex;width:max-content}.stripe div{display:flex;gap:clamp(10px,1.1vw,22px);padding-right:clamp(10px,1.1vw,22px)}.stripe img{width:clamp(210px,20vw,380px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;flex:none}
+@media(prefers-reduced-motion:no-preference){.stripe{animation:rull 60s linear infinite}.stripe:hover,.laget.ute .stripe{animation-play-state:paused}@keyframes rull{to{transform:translateX(-50%)}}}
+@media(prefers-reduced-motion:reduce){.stripe{width:auto;overflow-x:auto}.stripe div+div{display:none}}
+/* Oss */
+.to{padding:clamp(84px,10vw,190px) var(--kant);display:grid;gap:44px}.to h2{margin-bottom:.5em}.to .txt p{max-width:30em}.to .txt p+p{margin-top:1em}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:12px}.par img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px}.par figcaption{padding-top:12px;line-height:1.35}.par b{font-weight:600;display:block}
+@media(min-width:900px){.to{grid-template-columns:5.4fr 6.6fr;gap:5vw;align-items:center}.par{gap:1.4vw}.to h2{font-size:6.2vw}.par figure+figure{margin-top:5vw}}
+/* Sri Lanka */
+.sri{background:var(--dyp);color:#eef7f2}.sri .ord{padding:clamp(76px,8.5vw,165px) var(--kant) clamp(40px,4.6vw,90px);display:grid;gap:26px}.sri p{max-width:31em}.sri p+p{margin-top:1em}
+.hav{display:grid;grid-template-columns:1fr 1fr}.hav>*{width:100%;height:auto;aspect-ratio:9/14;object-fit:cover}
+@media(min-width:900px){.sri .ord{grid-template-columns:7fr 5fr;gap:6vw;align-items:end}.hav{grid-template-columns:repeat(4,1fr)}}
+/* Slutt */
+.slutt{background:var(--skog);color:#eef7f2;display:grid}.slutt .ord{padding:clamp(76px,8.5vw,165px) var(--kant)}.slutt h2{font-size:clamp(58px,9.4vw,180px);line-height:.88;margin-bottom:.4em}.slutt p{max-width:27em;font-size:1.14em;margin-bottom:1.7em}.slutt .ogsaa{margin:1.6em 0 0;font-size:1em}
+.slutt img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;aspect-ratio:1/1.1}
+@media(min-width:900px){.slutt{grid-template-columns:7.4fr 4.6fr}.slutt .ord{align-self:center}.slutt img{aspect-ratio:auto;min-height:100%;height:0}}
+@media(max-width:350px){.hode{font-size:16px;gap:10px}}
+</style>
 </head>
-<body><h1>Victor Skretteberg</h1></body>
+<body>
+<header class="topp">
+  <div class="hode"><strong>Victor Skretteberg</strong><span><a href="en/" lang="en" hreflang="en">English</a><a class="post" href="mailto:victor@arcads.no?subject=Vi%20vil%20ha%20flere%20kunder">victor@arcads.no</a></span></div>
+  <h1>Du driver bedriften.<br> Jeg skaffer kundene.</h1>
+  <div class="inn">
+    <p>Jeg heter Victor Skretteberg, og jeg er veldig god på min del. Så god at vi bare får betalt når annonsene gir deg salg.</p>
+    <div class="rad"><a class="knapp" href="mailto:victor@arcads.no?subject=Vi%20vil%20ha%20flere%20kunder">Skriv til Victor</a><p class="google">5,0 på Google</p></div>
+  </div>
+  <img class="foto" src="filer/victor-1000.webp" srcset="filer/victor-1000.webp 1000w, filer/victor-2400.webp 2400w" sizes="100vw" width="2400" height="3200" alt="Victor Skretteberg smiler, i svart T-skjorte med en laptop på bordet foran seg" fetchpriority="high">
+</header>
+
+<main>
+<section class="ja">
+  <h2>Disse har jeg skaffet kunder til.</h2>
+  <article class="kunde ur">
+    <div class="tekst"><p class="tall">549</p><div class="under"><p class="hva">forespørsler til Utvendig Renhold på 90 dager, fra juni til september 2026. De vasker tak og fasader. Hver forespørsel kostet 163&nbsp;kr, og da er folk som søkte på navnet deres også med.</p><blockquote><p>«Bra jobba boys! Very good.»</p><cite>Jonathan Rothe, daglig leder i Utvendig Renhold</cite></blockquote></div></div>
+    <figure><img src="filer/utvendig-renhold.webp" width="480" height="600" loading="lazy" alt="Annonse for Utvendig Renhold: en mann vasker et rødt tegltak"></figure>
+  </article>
+  <article class="kunde mokki">
+    <div class="tekst"><p class="tall">127 %</p><div class="under"><p class="hva">mer profitt hos Mokki i mars 2026 enn i mars 2025, etter deres egne tall. De selger solbriller til barn.</p><blockquote><p>«Wow, selv statics som fungerer så bra! Super jobb dere, fantastisk»</p><cite>Mattis Ohana Goksøyr, CMO i Mokki</cite></blockquote></div></div>
+    <figure><img src="filer/mokki.webp" width="480" height="600" loading="lazy" alt="Annonse for Mokki: gule barnesolbriller i en sandkasse"></figure>
+  </article>
+  <article class="kunde leid">
+    <div class="tekst"><blockquote><p class="stor">«Jeg har jobbet med <span class="hel">6-7</span> andre byråer før vi ble anbefalt Arcads. Det er en tidsepoke før og etter vi startet samarbeid med de.»</p><cite>Thommy Tellefsen, daglig leder i Leid.no, på Google</cite></blockquote><p class="hva">Leid.no leier ut tilhengere. De fikk 4,73&nbsp;kr i salg for hver krone de brukte på annonser.</p></div>
+    <figure><img src="filer/leid.webp" width="480" height="600" loading="lazy" alt="Annonse for Leid.no: en mann sitter bak i en skaphenger full av flytteesker"></figure>
+  </article>
+</section>
+
+<section class="regn" id="regn">
+  <div class="over"><h2>Vi får betalt når du selger.</h2><div><p>Vi tar som regel rundt 5 % av salget annonsene gir deg. Gir de ingenting, får vi ingenting. Selger du på telefon, sier du fra om hvilke forespørsler som ble til jobber. Er bedriften stor, lager vi en avtale som passer. Du har ingen binding.</p><p>Selve annonseplassen betaler du selv, rett til Google og Facebook. Regn med minst 30&nbsp;000&nbsp;kr i måneden. De pengene får du ikke tilbake om det går dårlig. Derfor sier jeg fra med en gang hvis jeg ikke har trua.</p></div></div>
+  <label for="verdi">Hvor mye salg gir annonsene deg på en måned?</label>
+  <output class="kr" id="kr" for="verdi">400&nbsp;000&nbsp;kr</output>
+  <input type="range" id="verdi" min="0" max="1000000" step="10000" value="400000" style="--q:calc(22px + (100% - 44px)*.4)" aria-describedby="fordi">
+  <ul class="leg"><li>Salget ditt</li><li>Vår del, rundt 5 %</li></ul>
+  <div class="dom">
+    <div><p class="merke">Da får vi rundt</p><p class="svar" id="svar">20&nbsp;000&nbsp;kr</p></div>
+    <div class="fordi" id="fordi"><p id="hvorfor">Dette er et regneeksempel med 5 %. Annonseplassen kommer i tillegg.</p><a href="mailto:victor@arcads.no?subject=Vi%20vil%20ha%20flere%20kunder">Skriv til meg</a></div>
+  </div>
+  <p class="skjult" aria-live="polite" id="les"></p>
+</section>
+
+<section class="hvem">
+  <div class="din"><h2>Din jobb</h2><ul>
+      <li><h3>Gjør kundene fornøyde.</h3><p>Da kommer de tilbake helt gratis.</p></li>
+      <li><h3>Svar når folk tar kontakt.</h3><p>Jeg kan skaffe deg forespørselen. Svare på den må du nesten gjøre selv.</p></li></ul></div>
+  <div class="min"><h2>Min jobb</h2><ul>
+      <li><h3>Finne ut hva som får folk til å velge deg.</h3><p>Så gjør vi det om til annonser folk stopper ved.</p></li>
+      <li><h3>Lage annonsene.</h3><p>Filmene og nettsidene de fører til, lager vi også selv.</p></li>
+      <li><h3>Følge med på pengene dine.</h3><p>Jeg styrer annonsene og graver i tallene. Hver mandag får du en rapport, og kontoene er dine egne.</p></li></ul></div>
+</section>
+
+<section class="laget">
+  <div class="topptekst"><h2>Litt av det vi har laget.</h2><p>Over 5000 annonser til nå, og over ti nye i uka.</p></div>
+  <div class="stripe" role="img" aria-label="Annonser vi har laget for Badstugutta, Leid.no, Utvendig Renhold, Mokki og QualiPet"><div><img src="filer/bg-7.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/leid-2.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/ur-5.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/mokki-1.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/bg-6.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/qualipet-1.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/mokki-7.webp" width="480" height="600" loading="lazy" alt=""></div><div aria-hidden="true"><img src="filer/bg-7.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/leid-2.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/ur-5.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/mokki-1.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/bg-6.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/qualipet-1.webp" width="480" height="600" loading="lazy" alt=""><img src="filer/mokki-7.webp" width="480" height="600" loading="lazy" alt=""></div></div>
+</section>
+
+<section class="to">
+  <div class="txt"><h2>Skriver du til meg, får du meg.</h2><p>Det er meg du snakker med, både før og etter at du har sagt ja. Jona Helgen lager annonsene, og han er like god på sitt som jeg er på mitt.</p><p>Vi startet Arcads i 2025. Firmaet holder til i Skien, og kundene er i hele Norge. Annonsene våre går på Google, Facebook, Instagram og Snapchat.</p></div>
+  <div class="par">
+    <figure><img src="filer/victor-vindu.webp" width="893" height="900" loading="lazy" alt="Victor Skretteberg i grå genser foran et vindu"><figcaption><b>Victor</b>Kundene, salget og tallene</figcaption></figure>
+    <figure><img src="filer/jona.webp" width="813" height="875" loading="lazy" alt="Jona Helgen smiler i kveldssol"><figcaption><b>Jona</b>Lager annonsene</figcaption></figure>
+  </div>
+</section>
+
+<section class="sri">
+  <div class="ord"><h2>Jeg er noen timer foran deg.</h2><div><p>Jeg jobber fra Sri Lanka, på norsk tid. Når klokka er åtte hos deg om vinteren, er den halv ett her. Jeg kan altså rekke en surfetur før du har fått i deg kaffen.</p><p>Alt dette har jeg filmet selv, fra brettet. På land kjører jeg KTM&nbsp;390&nbsp;Adventure.</p></div></div>
+  <div class="hav"><video src="filer/surf.mp4" poster="filer/surf.jpg" muted loop playsinline preload="none" aria-label="Grønn bølge og palmer på land, filmet fra surfebrettet"></video><img src="filer/surf-rosa-himmel.webp" width="540" height="960" loading="lazy" alt="Rosa himmel over havet, sett fra surfebrettet"><img src="filer/surf-gronn-bolge.webp" width="540" height="960" loading="lazy" alt="Grønn bølge rett foran surfebrettet"><img src="filer/surf-soloppgang.webp" width="540" height="960" loading="lazy" alt="Soloppgang over havet, sett fra surfebrettet"></div>
+</section>
+</main>
+
+<footer class="slutt">
+  <div class="ord"><h2>Skal vi dele på jobben?</h2><p>Skriv hva du driver med og hva du vil ha mer av. Så får du et ærlig svar på om jeg tror vi får det til.</p><a class="knapp varm" href="mailto:victor@arcads.no?subject=Vi%20vil%20ha%20flere%20kunder">Skriv til Victor</a><p class="ogsaa">victor@arcads.no, eller <a href="https://www.linkedin.com/in/victor-skretteberg-b7a562299/">finn meg på LinkedIn</a></p></div>
+  <img src="filer/victor-genser.webp" width="1100" height="1576" loading="lazy" alt="Victor Skretteberg smiler med armene i kors">
+</footer>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},r=$('verdi'),s=$('regn'),rolig=matchMedia('(prefers-reduced-motion:reduce)').matches,rort=false,T=["Ingen salg, ingen regning fra oss.", "Dette er et regneeksempel med 5 %. Annonseplassen kommer i tillegg.", "Selger dere så mye, lager vi heller en avtale som passer dere."];
+  var kr=function(n){var x=Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,' ');return x+' kr'};
+  function regn(){
+    var v=+r.value,tekst=!v?T[0]:v>=800000?T[2]:T[1];
+    $('kr').textContent=kr(v);$('svar').textContent=kr(v*.05);$('hvorfor').textContent=tekst;
+    r.style.setProperty('--q',v?'calc(22px + (100% - 44px)*'+v/r.max+')':'0px');r.setAttribute('aria-valuetext',kr(v));
+    return $('svar').textContent+'. '+tekst;
+  }
+  r.addEventListener('input',function(){rort=true;regn()});
+  r.addEventListener('change',function(){$('les').textContent=regn()});
+  ['pointerdown','keydown'].forEach(function(e){r.addEventListener(e,function(){rort=true})});
+  regn();
+  if(!rolig&&'IntersectionObserver' in window){
+    var o=new IntersectionObserver(function(e){
+      if(!e[0].isIntersecting||rort)return;o.disconnect();var t0;
+      requestAnimationFrame(function f(t){
+        if(rort)return;t0=t0||t;var p=Math.min(1,(t-t0)/2600),q=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+        r.value=q*400000;regn();if(p<1)requestAnimationFrame(f)});
+    },{threshold:.6});o.observe($('svar'));
+  }
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].target.classList.toggle('ute',!e[0].isIntersecting)}).observe(document.querySelector('.laget'));
+  var v=document.querySelector('video');
+  if(!rolig&&'IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){}):v.pause()},{threshold:.2}).observe(v);
+  else v.controls=true;
+})();
+</script>
+</body>
 </html>
